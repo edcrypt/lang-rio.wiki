@@ -1,0 +1,12 @@
+After languages like early Cobol and Fortran, where computation was described and basically a series of commands (instructions or imperative statements without much of an structure), new programming languages mostly fell into one of the families: algol-like, lispies, and later, smalltalk like massage passing languages. We could go directly into putting this languages into neat classifications based on their commonly accepted "paradigms", but let's ignore the fact that someone did this analysis already and try to understand the general metaphors this families try to employ. 
+
+First, algol-like is a really good name, because like Algol, this languages are based on the identification of 2 basic kinds of instructions on algorithm descriptions: one that returns values (expressions) and one that produce some "side-effect", like changing the course of execution (control flow) or altering some memory pointer (variable attribution). In the control flow aspect alone, they identify further patterns, like looping based on a condition, conditional execution or looping based on a counter. 
+
+Lispies are based around a different kind of metaphor and patterns. When code and values are basically the same, simple recursive functions can be used to manipulate both, and all kinds of computation can be built from it, and all kinds of metaphors can be built also.
+
+In this regard, Smalltalk like languages aren't that much different from lispies and other functional languages. Messages interchanged between "objects" (units of values and code to manipulate this values) take the place function calls as the mode of computation in this languages. If this messages are themselves dynamic and "first order" (they can be treated as objects or values too), they also can be used to built generally useful metaphors. 
+
+
+***
+
+We know that Algol-style became a generally accepted dialect between programmers almost everywhere, even if not universally. At the same time, we have to admit that the "homoiconicity" of languages like Io or some Lisps is useful to understand computation as a structure built on the execution of a very simple unifying concept. The challenge is to design a language that propiciates some very basic, easily identifiable idioms, on top of a very basic, yet powerful,  universal concept. 
